@@ -117,17 +117,17 @@ public class frmThaoTacThuMuc extends javax.swing.JFrame {
         File dir = new File(txtpath.getText());
         File dsFile[] = dir.listFiles();
         if (dsFile == null) {
-            JOptionPane.showMessageDialog(null, "sai duong dan");
+            JOptionPane.showMessageDialog(null, "sai duong dan!");
         } else {
             try {
                 DefaultListModel dm = new DefaultListModel();
                 for (int i = 0; i < dsFile.length; i++) {
-                    String fileName = dsFile[i].getName();
-                    dm.addElement(fileName);
+                    String filename = dsFile[i].getName();
+                    dm.addElement(filename);
                 }
                 list_file.setModel(dm);
             } catch (Exception e) {
-                {JOptionPane.showMessageDialog(null, e.toString());}
+                JOptionPane.showMessageDialog(null, e.toString());
             }
         }
     }//GEN-LAST:event_btnLietKeActionPerformed
