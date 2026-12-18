@@ -7,8 +7,8 @@
 <!-- the Compile on Save feature is turned off for the project. -->
 <!-- You can turn off the Compile on Save (or Deploy on Save) setting -->
 <!-- in the project's Project Properties dialog box.-->
-<project name="ThucHanh2_INETADDRESS" default="default" basedir=".">
-    <description>Builds, tests, and runs the project ThucHanh2_INETADDRESS.</description>
+<project name="ThucHanh3_INETADDRESS" default="default" basedir=".">
+    <description>Builds, tests, and runs the project ThucHanh3_INETADDRESS.</description>
     <import file="nbproject/build-impl.xml"/>
     <!--
 
@@ -58,7 +58,7 @@
 
     An example of overriding the target for project execution could look like this:
 
-        <target name="run" depends="ThucHanh2_INETADDRESS-impl.jar">
+        <target name="run" depends="ThucHanh3_INETADDRESS-impl.jar">
             <exec dir="bin" executable="launcher.exe">
                 <arg file="${dist.jar}"/>
             </exec>
